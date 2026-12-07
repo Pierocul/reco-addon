@@ -1,0 +1,12 @@
+# Normaliza los saltos de linea.
+* text=auto eol=lf
+*.png binary
+
+# La Asset Library descarga el zip del repositorio: con export-ignore, el zip
+# trae solo addons/reco (que ya incluye su LEEME y su LICENSE).
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/README.md export-ignore
+/LICENSE export-ignore
+/icon.png export-ignore
+/icon.svg export-ignore
